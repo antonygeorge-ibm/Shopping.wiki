@@ -32,3 +32,6 @@ PROBLEM STATEMENT:
 5. Orders
 - Display all orders for the logged in user
 
+
+Added a backend server which stores data of items available , user credentials and previous orders of user
+
